@@ -1,0 +1,36 @@
+This domain has been suspended
+
+---------- Forwarded message ----------
+From: BforeAI <Takedown@bfore.ai>
+Date: 12/18/2026
+Subject: Urgent Hosting Abuse & Fraudulent Logistics Tracking Portal / Phishing Report: nexaxcargo[.]primeeswift[.]com (IP: 174[.]138[.]191[.]235)
+To: abuse@interserver.net
+
+Dear Abuse & Trust & Safety Team,
+
+We are reporting a fraudulent logistics tracking portal and phishing website hosted on your infrastructure at hxxp://nexaxcargo[.]primeeswift[.]com/, resolving to IP 174[.]138[.]191[.]235. The site operates under the fabricated name "Nexax Cargo Prime Logistics" (typosquatting Nexus Logistics's name on a parent domain, primeeswift[.]com, designed to mimic tracking/shipment terminology) and uses a stock fake-tracking kit (frontend/assets/trackingAsset/) to defraud victims.
+
+- Type of Abuse: Phishing / Brand Impersonation / Fraudulent Shipment Tracking Portal
+- Specific URLs Where Content is Located: hxxp://nexaxcargo[.]primeeswift[.]com//
+- Official Brand Impersonated: nexuslogisticsglobal.com (Nexus Logistics)
+- Date and Time of Incident: 2026-12-16 at 01:57:27 UTC+7 (WIB)
+- Source IP Address (Hosting Server): 174[.]138[.]191[.]235
+Key indicators of active financial fraud on 174[.]138[.]191[.]235:
+
+- Token-Gated Scam Funnel: The tracking page requires a scammer-issued "Tracking Number" or "Shipment ID" to proceed, a standard mechanism used in delivery-fee phishing scams to onboard targeted victims. The portal displays a fabricated shipment status (e.g., "held at warehouse" / "customs clearance pending") to create urgency .
+- Live Scammer Interaction & Targeting: The site embeds a Smartsupp live chat widget to communicate directly with victims as fake logistics support, alongside Google Translate to target international victims.
+- Fabricated Tracking Lures & No Regulatory Standing: It promotes fake delivery exceptions and demands small "customs" or "redelivery" fees (typically $1–$15) via card payment forms, deploys active Login and Payment forms, and lists zero physical address, business license, or regulatory disclosure (only support@nexaxcargo[.]primeeswift[.]com). Legitimate carriers never request card details or CVV via an unsolicited tracking link .
+Nexus Logistics has zero affiliation with nexaxcargo[.]primeeswift[.]com. Hosting an unlicensed, fraudulent tracking portal and active phishing infrastructure on 174[.]138[.]191[.]235 directly violates your Acceptable Use Policy.
+
+Please disable hxxp://nexaxcargo[.]primeeswift[.]com// on 174[.]138[.]191[.]235 immediately, suspend the offending customer account, and confirm the action taken.
+
+
+
+
+Kind regards,
+Agatha
+
+-- 
+InterServer Abuse Dept
+
+For further information please review https://www.interserver.net/tips/kb/understanding-abuse-reports-at-interserver/ and https://www.interserver.net/tips/kb/interserver-legal-compliance-contacts/

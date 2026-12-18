@@ -1,0 +1,36 @@
+This domain has been suspended
+
+---------- Forwarded message ----------
+From: BforeAI <Takedown@bfore.ai>
+Date: 12/15/2026
+Subject: Urgent Hosting Abuse & Fraudulent Banking / Phishing Report: revoluteee[.]primeeswift[.]com (IP: 174[.]138[.]191[.]235)
+To: abuse@interserver.net
+
+Dear Abuse & Trust & Safety Team,
+
+We are reporting a fraudulent online banking and phishing website hosted on your infrastructure at hxxp://revoluteee[.]primeeswift[.]com/, resolving to IP 174[.]138[.]191[.]235. The site operates under the fabricated name "Revoluteee Prime Bank" (typosquatting Revolut's name on a parent domain, primeeswift[.]com, designed to mimic banking/SWIFT terminology) and uses a stock fake-bank kit (frontend/assets/bankAsset/) to defraud victims.
+
+- Type of Abuse: Phishing / Brand Impersonation / Fraudulent Online Banking
+- Specific URLs Where Content is Located: hxxp://revoluteee[.]primeeswift[.]com/
+- Official Brand Impersonated: revolut.com (Revolut)
+- Date and Time of Incident: 2026-12-16 at 01:57:27 UTC+7 (WIB)
+- Source IP Address (Hosting Server): 174[.]138[.]191[.]235
+Key indicators of active financial fraud on 174[.]138[.]191[.]235:
+
+- Token-Gated Scam Funnel: The registration page requires a scammer-issued "Registration Token" to sign up, a standard mechanism used in advance-fee and social-engineering banking scams to onboard targeted victims.
+- Live Scammer Interaction & Targeting: The site embeds a Smartsupp live chat widget to communicate directly with victims as fake bank support, alongside Google Translate to target international victims.
+- Fabricated Banking Lures & No Regulatory Standing: It promotes unrealistic returns ("up to 25% for deposits", "up to 30% cashback"), deploys active Login and Loan Application forms, and lists zero physical address, banking license, or regulatory disclosure (only support@revoluteee[.]primeeswift[.]com).
+Revolut has zero affiliation with revoluteee[.]primeeswift[.]com. Hosting an unlicensed, fraudulent banking portal and active phishing infrastructure on 174[.]138[.]191[.]235 directly violates your Acceptable Use Policy.
+
+Please disable hxxp://revoluteee[.]primeeswift[.]com/ on 174[.]138[.]191[.]235 immediately, suspend the offending customer account, and confirm the action taken.
+
+
+
+
+Kind regards,
+Agatha
+
+-- 
+InterServer Abuse Dept
+
+For further information please review https://www.interserver.net/tips/kb/understanding-abuse-reports-at-interserver/ and https://www.interserver.net/tips/kb/interserver-legal-compliance-contacts/
